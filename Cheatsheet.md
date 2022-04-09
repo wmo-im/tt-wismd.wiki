@@ -13,10 +13,18 @@
 ## Projects
 - https://github.com/wmo-im/wcmp/projects
 ## Repositories
-- https://github.com/wmo-im/wcmp (this repo)
-  - WMO Core Metadata Profile standard, KPIs and rubric
+### WCMP 1.x
+- https://github.com/wmo-im/wcmp
+  - WMO Core Metadata Profile standard 1.x, KPIs and rubric
 - https://github.com/wmo-im/wcmp-codelists
-  - WMO Core Metadata Profile codelists
+  - WMO Core Metadata Profile standard 1.x codelists
+
+### WCMP 2.x
+- https://github.com/wmo-im/wcmp2
+  - WMO Core Metadata Profile standard 2.x, KPIs
+- https://github.com/wmo-im/wcmp2-codelists
+  - WMO Core Metadata Profile standard 2.x codelists
+
 
 ## GitHub
 - Teams
