@@ -18,13 +18,14 @@
   - WMO Core Metadata Profile standard 1.x, KPIs and rubric
 - https://github.com/wmo-im/wcmp-codelists
   - WMO Core Metadata Profile standard 1.x codelists
-
 ### WCMP 2.x
 - https://github.com/wmo-im/wcmp2
   - WMO Core Metadata Profile standard 2.x, KPIs
 - https://github.com/wmo-im/wcmp2-codelists
   - WMO Core Metadata Profile standard 2.x codelists
-
+### Other
+- https://github.com/wmo-im/wis2-metadata-search
+  - WMO WIS 2.0 Discovery Metadata exchange, harvesting and search pilot project
 
 ## GitHub
 - Teams
