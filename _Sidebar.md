@@ -5,6 +5,7 @@
 * [WIS Metadata Catalogue](WISMetadataCatalogue)
 * [Tools](Tools)
 * [TT-WISMD Meetings](https://github.com/wmo-im/tt-wismetadata/wiki/Meetings)
+  * [2022-06-01](https://github.com/wmo-im/tt-wismetadata/wiki/Meeting-2022-06-01)
   * [2022-05-17](https://github.com/wmo-im/tt-wismetadata/wiki/Meeting-2022-05-17)
   * [2022-04-26](https://github.com/wmo-im/tt-wismetadata/wiki/Meeting-2022-04-26)
   * [2022-04-08](https://github.com/wmo-im/tt-wismetadata/wiki/Meeting-2022-04-08)
