@@ -12,13 +12,17 @@ TT-WISMD develops and maintains the following components in support of improved 
 |---|---|---|
 |Mr Tom KRALIDIS (Lead)|MSC|[@tomkralidis](https://github.com/tomkralidis)
 |Mr Guillaume AUBERT|EUMETSAT|[@gaubert](https://github.com/gaubert)
-|Mr Ján OSUSKY|HMEI|[@josusky](https://github.com/josusky)
-|Ms Hanane KAMIL|Météo Maroc|[@hananeKamil](https://github.com/hananeKamil)
-|Ms Julia SEILAND|DWD|[@jsieland](https://github.com/jsieland)
-|Ms Marta GUTIERREZ|ECMWF|[@martaguti](https://github.com/martaguti)
 |Mr Xinqiang HAN|CMA|[@Amienshxq](https://github.com/Amienshxq)
-|Mr Steve OLSON|NOAA|[@solson-nws](https://github.com/solson-nws)
+|Ms Hanane KAMIL|Météo Maroc|[@hananeKamil](https://github.com/hananeKamil)
 |Mr Ioannis MALLAS|ECMWF|[tbd](https://github.com/tbd)
+|Mr Ian MCDONALD|EUMETSAT|[@McDonald-Ian](https://github.com/McDonald-Ian)
+|Mr Steve OLSON|NOAA|[@solson-nws](https://github.com/solson-nws)
+|Mr Ján OSUSKY|HMEI|[@josusky](https://github.com/josusky)
+|Mr David PODEUR|MF|[@davidpodeur](https://github.com/davidpodeur)
+|Mr Renan RODRIGUES|INMET|
+|Ms Antje SCHREMMER|DWD|[@antje-s](https://github.com/antje-s)
+|Ms Julia SEILAND|DWD|[@jsieland](https://github.com/jsieland)
+|Mr Kentaro TSUBOI |JMA|[@ktsuboi-jma](https://github.com/ktsuboi-jma)
 
 ## WMO Secretariat
 
@@ -27,3 +31,21 @@ TT-WISMD develops and maintains the following components in support of improved 
 |Ms Anna MILAN|[@amilan17](https://github.com/orgs/wmo-im/people/amilan17)
 |Mr Enrico FUCILE|[@efucile](https://github.com/orgs/wmo-im/people/efucile)
 |Ms Xiaoxia CHEN|[@chenxiaoxia2019](https://github.com/chenxiaoxia2019)
+
+## Meetings
+https://github.com/wmo-im/tt-wismd/wiki/Meetings
+
+## Repositories
+* https://github.com/wmo-im/wcmp2
+* https://github.com/wmo-im/wcmp2-codelists
+* https://github.com/wmo-im/wis2-topic-hierarchy
+* https://github.com/wmo-im/wis2-notification-message
+* https://github.com/wmo-im/pywcmp
+
+## Legacy repositories
+* https://github.com/wmo-im/GTStoWIS2
+* https://github.com/wmo-im/wcmp
+
+
+
+
