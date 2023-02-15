@@ -10,8 +10,6 @@
 - [TT-WISMD chat on WMO adhoc Slack](https://wmo-cop.slack.com) (channel `#tt-wismd`)
 ## Meetings
 - [Meetings history](Meetings)
-## Projects
-- https://github.com/wmo-im/wcmp/projects
 ## Repositories
 ### WCMP 1.x
 - https://github.com/wmo-im/wcmp
