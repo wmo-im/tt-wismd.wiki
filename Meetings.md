@@ -2,6 +2,7 @@
 
 > Note: list order is date descending
 * [2023-09-11 - 2023-09-13](Meeting-2023-07-09-2023-09-13) (face-to-face WMO/Geneva)
+* [2023-08-28](Meeting-2023-08-28)
 * [2023-08-14](Meeting-2023-08-14)
 * [2023-07-07](Meeting-2023-07-07)
 * [2023-06-22](Meeting-2023-06-22)
