@@ -1,5 +1,11 @@
 # Overview
 
+## WIS2 Global Discovery Catalogue (GDC)
+
+The WIS2 GDC is available at https://api.weather.gc.ca/collections/wis2-discovery-metadata, providing WCMP2 records via OGC API - Records.
+
+A cache of WIS2 discovery metadata can be found at https://opendata.dwd.de/test/wis2/cache_metadata
+
 ## WIS 1.0 Metadata Catalogue
 
 The WIS 1.0 metadata catalogue is available online at one of the [GISC endpoints][1]
@@ -13,7 +19,3 @@ Selected GISC subset bundles of the catalogue can be found at https://gisc.dwd.d
 The bundles are updated nightly.
 
 [1]: https://community.wmo.int/activity-areas/wis/WIS%20GISCs
-
-## WIS 2.0 Metadata Catalogue
-
-TBD
