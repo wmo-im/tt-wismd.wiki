@@ -5,4 +5,4 @@
 * [Release management](https://github.com/wmo-im/tt-wismd/wiki/ReleaseManagement)
 * [WIS Metadata Catalogue](https://github.com/wmo-im/tt-wismd/wiki/WISMetadataCatalogue)
 
-![World Meteorological Organization](https://community.wmo.int/themes/wmo/logo.png)
+![World Meteorological Organization](https://wmo.int/themes/custom/server_theme/dist/images/logo.svg)
