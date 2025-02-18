@@ -1,2 +1,2 @@
-# WMO Task Team on WIS Metadata (TT-WISMD)
+# ![World Meteorological Organization](https://community.wmo.int/themes/custom/wmo/logo.png) WMO Task Team on WIS Metadata (TT-WISMD)
 TT-WISMD develops and maintains the following components in support of improved metadata and discoverability of data, products and services in the [WMO Information System (WIS)](https://community.wmo.int/activity-areas/wmo-information-system-wis) GISCs/DCPCs, as well mass market search engines.
