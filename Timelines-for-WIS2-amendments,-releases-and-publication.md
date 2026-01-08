@@ -1,3 +1,6 @@
+DRAFT timeline
+
+
 ## publish new editions of WIS2 Manual and WIS2 Guide
 - request LSP to republish the WIS2 Manual and Guide with all amendments from 2024 - 2026
 - January/February 2027
