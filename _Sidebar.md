@@ -4,5 +4,5 @@
 * [Tools](https://github.com/wmo-im/tt-wismd/wiki/Tools)
 * [Release management](https://github.com/wmo-im/tt-wismd/wiki/ReleaseManagement)
 * [WIS Metadata Catalogue](https://github.com/wmo-im/tt-wismd/wiki/WISMetadataCatalogue)
-* [Timelines](https://github.com/wmo-im/tt-wismd/wiki/Timelines-for-WIS2-amendments,-releases-and-publication)
+* [Timelines](https://github.com/wmo-im/et-w2it/wiki/Timelines-for-WIS2-amendments,-releases-and-publication)
 ![World Meteorological Organization](https://wmo.int/themes/custom/server_theme/dist/images/logo.svg)
